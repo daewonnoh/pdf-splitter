@@ -11,25 +11,14 @@
 - **실시간 PDF 미리보기 & 수동 설정**: 북마크가 없는 PDF에서도 우측 실시간 뷰어로 페이지를 확인하며 원클릭(`현재 페이지 입력`)으로 챕터를 나눌 수 있습니다.
 - **이중 다운로드 지원**: 분할 완료 후 **전체 ZIP 일괄 다운로드**와 **챕터별 개별 PDF 즉시 다운로드**를 모두 지원합니다.
 
-## 로컬 실행 방법
+## 사용 방법
 
-```bash
-npm install
-npm run dev
-```
+1. [PDF 분절기](https://daewonnoh.github.io/pdf-splitter/)에 접속해 PDF 파일을 끌어다 놓거나 선택합니다.
+2. 내장 목차가 있으면 **챕터 선택 화면**으로, 없으면 **수동 챕터 설정 화면**으로 이동합니다.
+3. 분할할 챕터를 선택한 뒤 **분할하기**를 누르면 전체 ZIP 또는 개별 PDF로 바로 저장할 수 있습니다.
 
-## 프로덕션 빌드
+## 제작 및 문의
 
-```bash
-npm run build
-```
-
-## GitHub Pages 배포
-
-1. 이 저장소를 GitHub에 푸시합니다 (`main` 브랜치).
-2. GitHub 저장소의 **Settings > Pages > Source**에서 **GitHub Actions**를 선택합니다.
-3. `.github/workflows/deploy.yml` 워크플로가 자동으로 빌드 및 배포를 수행합니다.
-
-## 라이선스
-
-[MIT License](LICENSE)
+- **제작**: 성균관대 국어국문학과 [노대원 교수](https://daewonnoh.github.io/)
+- **문의**: [novum@skku.edu](mailto:novum@skku.edu)
+- **라이선스**: MIT License
